@@ -1,0 +1,17 @@
+# Dependências e artefatos de build
+**/node_modules/
+**/bin/
+**/obj/
+**/dist/
+
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+backend/VacationManager.API/appsettings.json
+
+# Arquivos do sistema e IDE
+.DS_Store
+.idea/
+.vscode/
+*.user
