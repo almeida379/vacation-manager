@@ -3,7 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { vacationService } from '../services/vacationService';
 import type { VacationRequestDetail } from '../types';
 import { ArrowLeft, CheckCircle, XCircle, XOctagon, User, Calendar, Clock } from 'lucide-react';
-import { StatusBadge, formatDate, formatDateLong } from '../components/StatusBadge';
+import { StatusBadge, formatDate } from '../components/StatusBadge';
 import { useAuthStore } from '../store/authStore';
 
 const ACTION_LABELS: Record<string, string> = {

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { employeeService } from '../services/employeeService';
 import type { Employee } from '../types';
-import { Plus, Search, Eye, X } from 'lucide-react';
+import { Plus, Search, Eye, X, Users } from 'lucide-react';
 import { StatusBadge, formatDate } from '../components/StatusBadge';
 import { useAuthStore } from '../store/authStore';
 

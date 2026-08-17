@@ -1,7 +1,7 @@
 import { NavLink, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard, Users, Calendar, ClipboardList,
-  LogOut, Settings
+  LogOut
 } from 'lucide-react';
 import { useAuthStore } from '../store/authStore';
 
