@@ -9,6 +9,9 @@
 .env.*
 !.env.example
 backend/VacationManager.API/appsettings.json
+*.db
+*.db-shm
+*.db-wal
 
 # Arquivos do sistema e IDE
 .DS_Store
