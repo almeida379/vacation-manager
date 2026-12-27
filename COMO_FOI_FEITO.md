@@ -140,7 +140,7 @@ Os tipos em `src/types/` descrevem os dados esperados do backend. Assim o TypeSc
 
 Em `src/services/api.ts`, uma instância única do Axios concentra dois comportamentos:
 
-- usa `http://localhost:5000/api` como base para todos os endpoints;
+- usa `http://localhost:5109/api` como base (ou `VITE_API_URL`, se definida);
 - inclui `Authorization: Bearer <token>` quando há sessão;
 - ao receber `401`, limpa a sessão e redireciona para `/login`.
 

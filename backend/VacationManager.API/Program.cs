@@ -13,7 +13,8 @@ builder.Services.AddDbContext<AppDbContext>(opt =>
     opt.UseSqlite(builder.Configuration.GetConnectionString("Default") ?? "Data Source=vacation.db"));
 
 // ── Authentication / JWT ──────────────────────────────────────────────────
-var jwtKey = builder.Configuration["Jwt:Key"] ?? "SuperSecretKey123456789!@#Vacation";
+var jwtKey = builder.Configuration["Jwt:Key"] 
+    ?? throw new InvalidOperationException("Defina Jwt:Key no appsettings.json (veja appsettings.example.json).");
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(opt =>
     {
